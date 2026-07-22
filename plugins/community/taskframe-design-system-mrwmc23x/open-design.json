@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "taskframe-design-system-mrwmc23x",
+  "title": "TaskFrame design system",
+  "version": "0.1.0",
+  "description": "--- name: taskframe-design-system description: Apply TaskFrame's warm graphite, bone, and muted loden native macOS design system. ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

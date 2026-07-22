@@ -1,0 +1,19 @@
+{
+  "candidateId": "e462b7b4-2498-4cd1-9455-54c0a447f268",
+  "projectId": "brand-taskframe-is-a-local-first-868ced",
+  "runId": "66dd52b6-caf5-42a2-be12-bffc1470f591",
+  "conversationId": "3b4862cb-5b8e-46aa-89ed-57ee8414b7b6",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1784755050159
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 773,
+      "copied": true
+    }
+  ]
+}
